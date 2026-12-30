@@ -8,9 +8,10 @@
 # ── Use case content — the published product ────────────────────────────────
 /content/usecases/                  @ajeetchouksey @ajchava
 
-# ── Agent pipeline definitions — canonical copies live in ajch_platform and
-# are synced here via sync-vertical-agents.mjs; hand-edits here get
-# overwritten on the next sync, so a change here should be rare ───────────
+# ── Agent kit — .claude/ is generated from kit/ and kit.json by
+# ajch_agent_framework; edit the sources ───────────────────────────────────
+/kit/                               @ajeetchouksey @ajchava
+/kit.json                           @ajeetchouksey @ajchava
 /.claude/                           @ajeetchouksey @ajchava
 
 # ── CI/CD and validation — highest protection ───────────────────────────────

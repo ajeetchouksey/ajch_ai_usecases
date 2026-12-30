@@ -1,0 +1,31 @@
+{
+  "generatedBy": "ajch_agent_framework 0.3.0",
+  "vertical": "usecases",
+  "checks": [
+    {
+      "match": "/content/usecases/.*\\.json$",
+      "run": [
+        "scripts/validate-content.mjs"
+      ]
+    }
+  ],
+  "protected": [],
+  "generated": {
+    ".claude/agents/appsec-engineer.md": "ajch_agent_framework/shared/agents/appsec-engineer.md",
+    ".claude/agents/qa-engineer.md": "ajch_agent_framework/shared/agents/qa-engineer.md",
+    ".claude/agents/usecase-lead.md": "kit/agents/usecase-lead.md",
+    ".claude/agents/usecase-publisher.md": "kit/agents/usecase-publisher.md",
+    ".claude/agents/usecase-reviewer.md": "kit/agents/usecase-reviewer.md",
+    ".claude/agents/usecase-writer.md": "kit/agents/usecase-writer.md",
+    ".claude/commands/new-usecase.md": "kit/commands/new-usecase.md",
+    ".claude/hooks/guard-protected.mjs": "ajch_agent_framework/hooks/guard-protected.mjs",
+    ".claude/hooks/validate-on-write.mjs": "ajch_agent_framework/hooks/validate-on-write.mjs",
+    ".claude/skills/mermaid-diagram-craft/SKILL.md": "ajch_agent_framework/shared/skills/mermaid-diagram-craft/SKILL.md",
+    ".claude/skills/model-policy/SKILL.md": "ajch_agent_framework/skills/model-policy.mjs",
+    ".claude/skills/sdlc/SKILL.md": "ajch_agent_framework/skills/sdlc.mjs",
+    ".claude/skills/vertical-pipeline/SKILL.md": "ajch_agent_framework/shared/skills/vertical-pipeline/SKILL.md",
+    "scripts/validate-content.mjs": "ajch_agent_framework/checks/validate-content.mjs",
+    ".claude/hooks/kit-config.json": "kit.json",
+    ".claude/kit.lock.json": "kit.json"
+  }
+}

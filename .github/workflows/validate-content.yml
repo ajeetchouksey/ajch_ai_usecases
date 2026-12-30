@@ -1,10 +1,8 @@
 name: Validate UseCases content
 
 on:
+  # Every pull request: `validate` is a required check on main.
   pull_request:
-    paths:
-      - 'content/usecases/**'
-      - 'scripts/validate-content.mjs'
   push:
     branches: [main]
     paths:
@@ -16,17 +14,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Validate content schema
-        shell: bash
-        run: |
-          shopt -s globstar nullglob
-          node scripts/validate-content.mjs \
-            content/usecases/index.json \
-            content/usecases/_source-intel.json \
-            content/usecases/cases/*.json
+      # The agent kit matches kit/ and kit.json, then the content is valid.
+      # Keep this version equal to "framework" in kit.json.
+      # 0d88726 is v0.3.0 before release; switch to @v0.3.0 once it is tagged.
+      - uses: ajeetchouksey/ajch_agent_framework/actions/content-checks@0d887265ee852ba70d98eeae3a3a147e5f276c1f
 
   # Notifies ajch_platform to regenerate public/content/stats.json (and,
   # once it lands, relationships.json) — near-real-time counterpart to the

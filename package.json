@@ -1,0 +1,12 @@
+{
+  "name": "ajch_ai_usecases",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AaryaAI's enterprise AI use-case library and the agent kit that writes it.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/validate-content.mjs",
+    "kit": "node scripts/kit.mjs",
+    "kit:check": "node scripts/kit.mjs --check"
+  }
+}
