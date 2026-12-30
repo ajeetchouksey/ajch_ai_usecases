@@ -1,0 +1,31 @@
+{
+  "$schema": "../ajch_agent_framework/schemas/kit.schema.json",
+  "framework": "0.3.0",
+  "vertical": {
+    "key": "usecases",
+    "name": "AI Use Cases",
+    "contentRoot": "content/usecases"
+  },
+  "shared": {
+    "agents": [
+      "appsec-engineer",
+      "qa-engineer"
+    ],
+    "skills": [
+      "vertical-pipeline",
+      "mermaid-diagram-craft"
+    ],
+    "checks": [
+      "validate-content"
+    ]
+  },
+  "protected": [],
+  "checks": [
+    {
+      "match": "/content/usecases/.*\\.json$",
+      "run": [
+        "scripts/validate-content.mjs"
+      ]
+    }
+  ]
+}

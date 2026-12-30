@@ -1,0 +1,66 @@
+{
+  "framework": "0.3.0",
+  "vertical": "usecases",
+  "files": {
+    ".claude/agents/appsec-engineer.md": {
+      "sha": "44a3aec24df92f03",
+      "source": "ajch_agent_framework/shared/agents/appsec-engineer.md"
+    },
+    ".claude/agents/qa-engineer.md": {
+      "sha": "047b1a61a700b25d",
+      "source": "ajch_agent_framework/shared/agents/qa-engineer.md"
+    },
+    ".claude/agents/usecase-lead.md": {
+      "sha": "c2cfd1324706e5c1",
+      "source": "kit/agents/usecase-lead.md"
+    },
+    ".claude/agents/usecase-publisher.md": {
+      "sha": "115e0f188026b9e8",
+      "source": "kit/agents/usecase-publisher.md"
+    },
+    ".claude/agents/usecase-reviewer.md": {
+      "sha": "50ab2252bdd1d532",
+      "source": "kit/agents/usecase-reviewer.md"
+    },
+    ".claude/agents/usecase-writer.md": {
+      "sha": "a0f99256851f7e60",
+      "source": "kit/agents/usecase-writer.md"
+    },
+    ".claude/commands/new-usecase.md": {
+      "sha": "3fa4f7b081a02701",
+      "source": "kit/commands/new-usecase.md"
+    },
+    ".claude/hooks/guard-protected.mjs": {
+      "sha": "d95f10676fd151de",
+      "source": "ajch_agent_framework/hooks/guard-protected.mjs"
+    },
+    ".claude/hooks/kit-config.json": {
+      "sha": "715e6833a025b734",
+      "source": "kit.json"
+    },
+    ".claude/hooks/validate-on-write.mjs": {
+      "sha": "cfe6fdd30f802f9b",
+      "source": "ajch_agent_framework/hooks/validate-on-write.mjs"
+    },
+    ".claude/skills/mermaid-diagram-craft/SKILL.md": {
+      "sha": "35051dada0cea67e",
+      "source": "ajch_agent_framework/shared/skills/mermaid-diagram-craft/SKILL.md"
+    },
+    ".claude/skills/model-policy/SKILL.md": {
+      "sha": "8d3318e13d292aac",
+      "source": "ajch_agent_framework/skills/model-policy.mjs"
+    },
+    ".claude/skills/sdlc/SKILL.md": {
+      "sha": "e11b8e7ef398382e",
+      "source": "ajch_agent_framework/skills/sdlc.mjs"
+    },
+    ".claude/skills/vertical-pipeline/SKILL.md": {
+      "sha": "39993a1544256a17",
+      "source": "ajch_agent_framework/shared/skills/vertical-pipeline/SKILL.md"
+    },
+    "scripts/validate-content.mjs": {
+      "sha": "6f6a72354fce09ff",
+      "source": "ajch_agent_framework/checks/validate-content.mjs"
+    }
+  }
+}

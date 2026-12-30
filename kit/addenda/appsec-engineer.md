@@ -1,0 +1,5 @@
+- [ ] Case JSON contains all required fields: `id, title, vertical, patterns[], problem, solution, whoItsFor, workflowSteps[], keyInsights, relatedExams[], examScenarioPotential, blogPotential, mermaidDiagram, architectureNotes, relatedUseCases[], techStack[], failureModes[], scalingConsiderations[], integrations[]`. `relatedInterviewQs[]` and `mermaidDiagramCaption` are optional; a missing caption is a note, not a block
+- [ ] `vertical` matches an existing `verticals[].id` in `content/usecases/index.json`
+- [ ] `patterns[]` entries all match existing `patterns[].id` values in the index
+- [ ] `relatedUseCases[]` entries reference case `id`s that actually exist (or are being added in the same batch)
+- [ ] `index.json`'s `totalCount` and the relevant `verticals[].count` are incremented for each new case (not for a case that was already a title-only entry)
